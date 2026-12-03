@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wealthness personal finance and financial literacy dashboard">
+    <title>Financial Guides | Wealthness</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body data-page="guides">
+    <div class="app-shell">
+
+        <!-- Side bar -->
+<aside class="sidebar" id="sidebar">
+            <a class="brand" href="index.html">
+                <div class="brand-mark">W</div>
+                <div>
+                    <div class="brand-name">Wealthness</div>
+                    <div class="brand-tag">Your Money, in Focus.</div>
+                </div>
+            </a>
+
+            <div class="nav-label">Main</div>
+            <!-- Links to the different pages of the website -->
+<nav class="nav-list">
+                <a class="nav-link" href="index.html"><span class="nav-icon">▦</span>Overview</a>
+                <a class="nav-link" href="budget.html"><span class="nav-icon">↗</span>Budget &amp; Expenses</a>
+                <a class="nav-link" href="savings.html"><span class="nav-icon">◎</span>Savings Goals</a>
+                <a class="nav-link" href="debt.html"><span class="nav-icon">▤</span>Debt Management</a>
+                <a class="nav-link" href="calendar.html"><span class="nav-icon">▦</span>Financial Calendar</a>
+            </nav>
+            <div class="nav-label nav-label-spaced">Resources</div>
+            <nav class="nav-list">
+                <a class="nav-link active" href="guides.html"><span class="nav-icon">▧</span>Financial Guides</a>
+                <a class="nav-link" href="settings.html"><span class="nav-icon">⚙</span>Settings</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="sidebar-tip">
+                    <strong>Small steps add up.</strong>
+                    <p>Build healthy money habits one decision at a time.</p>
+                </div>
+                <div class="sidebar-footer">
+                    © 2026 Wealthness · Student project
+                </div>
+            </div>
+        </aside>
+
+        <div class="mobile-overlay" id="mobile-overlay"></div>
+
+        <div class="main">
+            <!-- Top bar -->
+<header class="topbar">
+                <div class="topbar-left">
+                    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation">☰</button>
+                    <div class="breadcrumb">
+                        Workspace <a href="guides.html">Financial Guides</a> <strong>Saving as a student</strong>
+                    </div>
+                </div>
+
+                <div class="topbar-right">
+                    <span class="today" id="current-date"></span>
+                    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Toggle dark mode">☾ <span>Dark mode</span></button><div class="avatar">W</div>
+                </div>
+            </header>
+
+            <!-- Main content -->
+<main class="content">
+                <div class="page-heading">
+                    <div>
+                        <div class="eyebrow">WEALTHNESS WORKSPACE</div>
+                        <h1>Saving as a student</h1>
+                        <p class="page-subtitle">A practical guide to saving as a student.</p>
+                    </div>
+                </div>
+
+                <!-- Financial guide content -->
+                <section class="panel guide-lesson"><p>Choose a small amount you can save consistently. Separate savings from everyday spending, set a clear goal, and track progress. Increase contributions when you have extra money, without compromising essentials.</p><h2>Steps to remember</h2><ol><li>Choose a manageable amount</li><li>Set a goal and track progress</li><li>Separate savings from spending</li><li>Adjust when circumstances change</li></ol><p><a class="guide-read-link" href="guides.html">← Back to all financial guides</a></p></section><section class="guide-image-gallery"><div class="guide-image-grid"><figure><img src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&w=900&q=80" alt="Saving as a student visual 1" loading="lazy"></figure><figure><img src="https://images.unsplash.com/photo-1553729459-2e3f4e9b6f4?auto=format&fit=crop&w=900&q=80" alt="Saving as a student visual 2" loading="lazy"></figure><figure><img src="https://images.unsplash.com/photo-1559526324-593bc073d938?auto=format&fit=crop&w=900&q=80" alt="Savings and planning" loading="lazy"></figure></div></section>
+            <section class="panel guide-media-panel"><h2>More to watch</h2><div class="guide-video-grid"><div class="guide-video"><h3>How to Start Managing Your Money | 6 Steps for Complete Beginners</h3><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/fIykr3rksA4" title="How to Start Managing Your Money | 6 Steps for Complete Beginners" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div></div></section></main>
+        </div>
+    </div>
+
+    <div id="toast" class="success-message hidden" role="status" aria-live="polite" style="position:fixed;right:20px;bottom:20px;z-index:50;box-shadow:var(--shadow)"></div>
+</body>
+</html>

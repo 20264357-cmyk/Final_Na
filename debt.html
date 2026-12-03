@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wealthness personal finance and financial literacy dashboard">
+    <title>Debt Management | Wealthness</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body data-page="debt">
+    <div class="app-shell">
+
+        <!-- Side bar -->
+<aside class="sidebar" id="sidebar">
+            <a class="brand" href="index.html">
+                <div class="brand-mark">W</div>
+                <div>
+                    <div class="brand-name">Wealthness</div>
+                    <div class="brand-tag">Your Money, in Focus.</div>
+                </div>
+            </a>
+
+            <div class="nav-label">Main</div>
+            <!-- Links to the different pages of the website -->
+<nav class="nav-list">
+                <a class="nav-link" href="index.html"><span class="nav-icon">▦</span>Overview</a>
+                <a class="nav-link" href="budget.html"><span class="nav-icon">↗</span>Budget &amp; Expenses</a>
+                <a class="nav-link" href="savings.html"><span class="nav-icon">◎</span>Savings Goals</a>
+                <a class="nav-link active" href="debt.html"><span class="nav-icon">▤</span>Debt Management</a>
+                <a class="nav-link" href="calendar.html"><span class="nav-icon">▦</span>Financial Calendar</a>
+            </nav>
+            <div class="nav-label nav-label-spaced">Resources</div>
+            <nav class="nav-list">
+                <a class="nav-link" href="guides.html"><span class="nav-icon">▧</span>Financial Guides</a>
+                <a class="nav-link" href="settings.html"><span class="nav-icon">⚙</span>Settings</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="sidebar-tip">
+                    <strong>Small steps add up.</strong>
+                    <p>Build healthy money habits one decision at a time.</p>
+                </div>
+                <div class="sidebar-footer">
+                    © 2026 Wealthness · Student project
+                </div>
+            </div>
+        </aside>
+
+        <div class="mobile-overlay" id="mobile-overlay"></div>
+
+        <div class="main">
+            <!-- Top bar -->
+<header class="topbar">
+                <div class="topbar-left">
+                    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation">☰</button>
+                    <div class="breadcrumb">
+                        Workspace <strong>Debt Management</strong>
+                    </div>
+                </div>
+
+                <div class="topbar-right">
+                    <span class="today" id="current-date"></span>
+                    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Toggle dark mode">☾ <span>Dark mode</span></button><div class="avatar">W</div>
+                </div>
+            </header>
+
+            <!-- Main content -->
+<main class="content">
+                <div class="page-heading">
+                    <div>
+                        <div class="eyebrow">WEALTHNESS WORKSPACE</div>
+                        <h1>Debt Management</h1>
+                        <p class="page-subtitle">Keep track of what you owe and monitor your repayment progress.</p>
+                    </div>
+                </div>
+
+                <!-- Debt content -->
+                <section class="grid stats-grid">
+                    <article class="stat-card">
+                        <div class="stat-label">Outstanding debt</div>
+                        <div class="stat-value" id="debt-total">₱0.00</div>
+                        <div class="stat-note">Remaining recorded balances</div>
+                    </article>
+                </section>
+
+                <!-- Debt content -->
+                <section class="grid two-col">
+
+                    <article class="panel">
+                        <div class="panel-heading">
+                            <div>
+                                <h2>Add a debt</h2>
+                                <p class="panel-subtitle">Record the amount you currently owe.</p>
+                            </div>
+                        </div>
+
+                        <!-- Form for user input -->
+                        <form id="debt-form">
+                            <div class="form-grid">
+                                <div class="form-field full">
+                                    <label for="debt-name">Debt name / lender</label>
+                                    <input id="debt-name" placeholder="e.g. Personal loan" required>
+                                </div>
+
+                                <div class="form-field">
+                                    <label for="debt-type">Debt type</label>
+                                    <select id="debt-type">
+                                        <option>Personal</option>
+                                        <option>Credit card</option>
+                                        <option>Student loan</option>
+                                        <option>Buy now, pay later</option>
+                                        <option>Other</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-field">
+                                    <label for="debt-amount">Original amount (₱)</label>
+                                    <input id="debt-amount" type="number" min="0.01" step=".01" required>
+                                </div>
+
+                                <div class="form-field full">
+                                    <label for="debt-due">Next due date (optional)</label>
+                                    <input id="debt-due" type="date">
+                                </div>
+                            </div>
+
+                            <div class="form-actions">
+                                <button class="btn btn-primary">Add debt</button>
+                            </div>
+                        </form>
+                    </article>
+
+                    <article class="panel">
+                        <div class="panel-heading">
+                            <div>
+                                <h2>Repayment reminder</h2>
+                                <p class="panel-subtitle">A simple way to stay organized.</p>
+                            </div>
+                        </div>
+
+                        <p style="font-size:12px;color:var(--muted);line-height:1.8">
+                            Record payments when you make them so your remaining balances stay accurate. Check due dates and consider prioritizing required minimum payments. Interest and fees are not automatically calculated in this version.
+                        </p>
+                    </article>
+
+                </section>
+
+                <!-- Debt content -->
+                <section class="panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h2>Your debts</h2>
+                            <p class="panel-subtitle">Record a payment to update the remaining balance.</p>
+                        </div>
+                    </div>
+
+                    <div class="grid equal-col" id="debt-list"></div>
+                </section>
+
+            </main>
+        </div>
+    </div>
+
+    <div id="toast" class="success-message hidden" role="status" aria-live="polite" style="position:fixed;right:20px;bottom:20px;z-index:50;box-shadow:var(--shadow)"></div>
+</body>
+</html>

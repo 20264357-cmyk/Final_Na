@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wealthness personal finance and financial literacy dashboard">
+    <title>Financial Guides | Wealthness</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body data-page="guides">
+    <div class="app-shell">
+
+        <!-- Side bar -->
+<aside class="sidebar" id="sidebar">
+            <a class="brand" href="index.html">
+                <div class="brand-mark">W</div>
+                <div>
+                    <div class="brand-name">Wealthness</div>
+                    <div class="brand-tag">Your Money, in Focus.</div>
+                </div>
+            </a>
+
+            <div class="nav-label">Main</div>
+            <!-- Links to the different pages of the website -->
+<nav class="nav-list">
+                <a class="nav-link" href="index.html"><span class="nav-icon">▦</span>Overview</a>
+                <a class="nav-link" href="budget.html"><span class="nav-icon">↗</span>Budget &amp; Expenses</a>
+                <a class="nav-link" href="savings.html"><span class="nav-icon">◎</span>Savings Goals</a>
+                <a class="nav-link" href="debt.html"><span class="nav-icon">▤</span>Debt Management</a>
+                <a class="nav-link" href="calendar.html"><span class="nav-icon">▦</span>Financial Calendar</a>
+            </nav>
+            <div class="nav-label nav-label-spaced">Resources</div>
+            <nav class="nav-list">
+                <a class="nav-link active" href="guides.html"><span class="nav-icon">▧</span>Financial Guides</a>
+                <a class="nav-link" href="settings.html"><span class="nav-icon">⚙</span>Settings</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="sidebar-tip">
+                    <strong>Small steps add up.</strong>
+                    <p>Build healthy money habits one decision at a time.</p>
+                </div>
+                <div class="sidebar-footer">
+                    © 2026 Wealthness · Student project
+                </div>
+            </div>
+        </aside>
+
+        <div class="mobile-overlay" id="mobile-overlay"></div>
+
+        <div class="main">
+            <!-- Top bar -->
+<header class="topbar">
+                <div class="topbar-left">
+                    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation">☰</button>
+                    <div class="breadcrumb">
+                        Workspace <strong>Financial Guides</strong>
+                    </div>
+                </div>
+
+                <div class="topbar-right">
+                    <span class="today" id="current-date"></span>
+                    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Toggle dark mode">☾ <span>Dark mode</span></button><div class="avatar">W</div>
+                </div>
+            </header>
+
+            <!-- Main content -->
+<main class="content">
+                <div class="page-heading">
+                    <div>
+                        <div class="eyebrow">WEALTHNESS WORKSPACE</div>
+                        <h1>Financial Guides</h1>
+                        <p class="page-subtitle">Simple lessons to help you make informed financial decisions.</p>
+                    </div>
+                </div>
+
+                <!-- Financial guide content -->
+                <section class="grid guide-grid"><article class="panel guide-card"><div class="guide-icon">🧾</div><h3>Budgeting basics</h3><p>Learn how to plan income and expenses.</p><a class="guide-read-link" href="budgeting-basics.html">Open guide →</a></article><article class="panel guide-card"><div class="guide-icon">🐷</div><h3>Saving as a student</h3><p>Build a savings habit with a limited allowance.</p><a class="guide-read-link" href="saving-as-student.html">Open guide →</a></article><article class="panel guide-card"><div class="guide-icon">🛒</div><h3>Needs vs. wants</h3><p>Recognize the difference before making a purchase.</p><a class="guide-read-link" href="needs-vs-wants.html">Open guide →</a></article><article class="panel guide-card"><div class="guide-icon">🛟</div><h3>Emergency funds</h3><p>Prepare for unexpected expenses.</p><a class="guide-read-link" href="emergency-funds.html">Open guide →</a></article><article class="panel guide-card"><div class="guide-icon">💳</div><h3>Responsible borrowing</h3><p>Understand the cost and responsibility of debt.</p><a class="guide-read-link" href="responsible-borrowing.html">Open guide →</a></article><article class="panel guide-card"><div class="guide-icon">📅</div><h3>Debt repayment strategies</h3><p>Make a clear plan for paying down balances.</p><a class="guide-read-link" href="debt-repayment.html">Open guide →</a></article></section><section class="panel guide-media-panel"><h2>Video learning</h2><p>Watch a tutorial, then explore the related guide.</p><div class="guide-video-grid"><div class="guide-video"><h3>How to Make a Budget | Money Instructor</h3><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/7Sz3G-rnYZA" title="How to Make a Budget | Money Instructor" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div><div class="guide-video"><h3>How to Start Managing Money for Students and Beginners</h3><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/ZIJnFgMXGwo" title="How to Start Managing Money for Students and Beginners" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div><div class="guide-video"><h3>Financial literacy: Needs and wants</h3><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/w3qxDv7xESs" title="Financial literacy: Needs and wants" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div><div class="guide-video"><h3>6 Financial Basics Every College Student Should Know | SoFi</h3><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/FVw0ssVpCYg" title="6 Financial Basics Every College Student Should Know | SoFi" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div><div class="guide-video"><h3>Financial Literacy for Kids: finance and budgeting</h3><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/0iRbD5rM5qc" title="Financial Literacy for Kids: finance and budgeting" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div><div class="guide-video"><h3>Financial Literacy overview</h3><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/oV41pUvUYgk" title="How to Pay Off Your Debts (Fast) | The Ultimate Guide" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div></div></section>
+            <section class="guide-image-gallery"><div class="guide-image-grid"><figure><img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?auto=format&fit=crop&w=700&q=80" alt="Budget planning" loading="lazy"></figure><figure><img src="https://images.unsplash.com/photo-1559526324-593bc073d938?auto=format&fit=crop&w=700&q=80" alt="Tracking expenses" loading="lazy"></figure><figure><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=700&q=80" alt="Saving regularly" loading="lazy"></figure><figure><img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=700&q=80" alt="Financial goals" loading="lazy"></figure><figure><img src="https://images.unsplash.com/photo-1554224155-1696413565d3?auto=format&fit=crop&w=700&q=80" alt="Everyday spending" loading="lazy"></figure><figure><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=700&q=80" alt="Planning ahead" loading="lazy"></figure><figure><img src="https://images.unsplash.com/photo-1554224154-26032ffc0d07?auto=format&fit=crop&w=700&q=80" alt="Student money habits" loading="lazy"></figure><figure><img src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&w=700&q=80" alt="Building savings" loading="lazy"></figure><figure><img src="https://images.unsplash.com/photo-1553729459-2e3f4e9b6f4?auto=format&fit=crop&w=700&q=80" alt="Managing priorities" loading="lazy"></figure><figure><img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=700&q=80" alt="Money decisions" loading="lazy"></figure></div></section></main>
+        </div>
+    </div>
+
+    <div id="toast" class="success-message hidden" role="status" aria-live="polite" style="position:fixed;right:20px;bottom:20px;z-index:50;box-shadow:var(--shadow)"></div>
+</body>
+</html>
